@@ -45,7 +45,7 @@ function App() {
       setLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/digest",
+        "https://ai-news-digest-0mlc.onrender.com/api/digest",
         {
           method: "POST",
           headers: {
